@@ -47,7 +47,7 @@ Edge, installed in one tap from its **Store**.
 
 ## Install
 
-1. Install [Raidtech Edge](https://github.com/raidoudou/raidtech-edge) (Raidtech Edge Hub **0.16.33 or newer**), with the
+1. Install [Raidtech Edge](https://github.com/raidoudou/raidtech-edge) (Raidtech Edge Hub **0.16.34 or newer**), with the
    hub's own window on the Xeneon (the tray menu's **Show on the XENEON EDGE**, the default without iCUE). Inside iCUE,
    AppSwap cannot make room for another app.
 2. On the Xeneon, open the **Store**, find **AppSwap**, tap **Install**, then open it from the Edges app or the dock.
