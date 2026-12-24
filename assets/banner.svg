@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="AppSwap: any window of your PC, full screen on your CORSAIR XENEON EDGE, and back">
+  <defs>
+    <style>text { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }</style>
+  </defs>
+
+  <rect width="1200" height="320" rx="24" fill="#0d1016"/>
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="23.5" fill="none" stroke="#232833"/>
+
+  <!-- left column: 64 from the edge, y 66 to 254 -->
+  <svg x="64" y="66" width="68" height="68" viewBox="0 0 120 120"><rect width="120" height="120" rx="26" fill="#B552C4"/><g transform="translate(0 -2)"><path fill="#74317E" transform="translate(0 5)" d="M33 18H87Q96 18 96 27V59Q96 68 87 68H33Q24 68 24 59V27Q24 18 33 18ZM21 78H99Q106 78 106 85V95Q106 102 99 102H21Q14 102 14 95V85Q14 78 21 78Z"/><path fill="#151A2C" d="M33 18H87Q96 18 96 27V59Q96 68 87 68H33Q24 68 24 59V27Q24 18 33 18ZM21 78H99Q106 78 106 85V95Q106 102 99 102H21Q14 102 14 95V85Q14 78 21 78Z"/><path fill="#B552C4" fill-opacity=".55" d="M32.5 24.5a3 3 0 1 0 .01 0ZM42 24.5a3 3 0 1 0 .01 0ZM23 84H97Q100 84 100 87V93Q100 96 97 96H23Q20 96 20 93V87Q20 84 23 84Z"/><path fill="#FBE3FF" d="M41 33H49V48H57L45 64L33 48H41ZM75 33L87 49H79V64H71V49H63Z"/></g></svg>
+  <text x="150" y="118" font-size="50" font-weight="800" fill="#ffffff" letter-spacing="-0.5">AppSwap</text>
+  <text x="64" y="180" font-size="22" font-weight="600" fill="#eef2f6">Any window of your PC, full screen on your</text>
+  <text x="64" y="210" font-size="22" font-weight="600" fill="#cf7bdb">CORSAIR XENEON EDGE</text>
+  <text x="64" y="254" font-size="15" fill="#8b95a5">Tap it or drag it there, swipe to come back. Free and open source.</text>
+
+  <!-- the Edge with the hub's drop zone, a made-up app's window dragged onto it -->
+  <svg x="660" y="66" width="476" height="188" viewBox="0 0 476 188">
+    <rect x="1" y="17" width="474" height="170" rx="18" fill="#07090d" stroke="#2a303c" stroke-width="2"/>
+    <rect x="12" y="28" width="452" height="148" rx="8" fill="#0b0c14"/>
+    <rect x="18" y="34" width="440" height="136" rx="7" fill="#231d47" stroke="#7c5cff" stroke-width="2"/>
+    <text x="330" y="107" font-size="15" font-weight="600" fill="#e8ecf4" text-anchor="middle">Drop here to fill the Xeneon</text>
+    <rect x="44" y="2" width="168" height="112" rx="7" fill="#2a1420"/>
+    <path d="M51 2H205Q212 2 212 9V20H44V9Q44 2 51 2Z" fill="#f3f3f3"/>
+    <text x="54" y="16" font-size="11" fill="#222222">Wave Radio</text>
+    <circle cx="90" cy="67" r="27" fill="#160a11"/><circle cx="90" cy="67" r="11" fill="#d9467a"/><circle cx="90" cy="67" r="3" fill="#ffffff"/>
+    <g fill="#d9467a"><rect x="134" y="60" width="4" height="14" rx="2"/><rect x="142" y="54" width="4" height="26" rx="2"/><rect x="150" y="48" width="4" height="38" rx="2"/><rect x="158" y="57" width="4" height="20" rx="2"/><rect x="166" y="51" width="4" height="32" rx="2"/><rect x="174" y="61" width="4" height="12" rx="2"/></g>
+    <path d="M150 8v18l4.500-4 3 7 3-1.300-3-6.700H164z" fill="#ffffff" stroke="#000000"/>
+  </svg>
+</svg>
